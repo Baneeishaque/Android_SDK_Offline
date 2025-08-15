@@ -1,0 +1,37 @@
+{
+  "recommendations": [
+    "pkief.material-icon-theme",
+    "sleistner.vscode-fileutils",
+    "vscode.configuration-editing",
+    "vscode.git",
+    "vscode.git-base",
+    "vscode.github",
+    "vscode.json",
+    "vscode.json-language-features",
+    "vscode.references-view",
+    "vscode.search-result",
+    "vscode.terminal-suggest",
+    "vscode.xml",
+    "zainChen.json"
+  ],
+  "onlyVscodeSupported": [
+    "github.copilot",
+    "github.copilot-chat"
+  ],
+  "additionalRecommendations": [
+    "continue.continue",
+    "gocodeo.gocodeo",
+    "google.geminicodeassist",
+    "taichikubo.dired-plus"
+  ],
+  "onlyDesktopSupported": [
+  ],
+  "gitpodAlternativeRecommendations": [
+    "fittentech.fitten-code",
+    "nick-rudenko.back-n-forth",
+    "vscode.github-authentication"
+  ],
+  "vscodeAlternativeRecommendations": [
+    "vscode.theme-defaults"
+  ]
+}
